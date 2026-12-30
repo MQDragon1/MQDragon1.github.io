@@ -135,7 +135,7 @@ h3 { font-weight: 600; font-size: 26px; line-height: 1.2; margin-bottom: 8px; }
 .people li { padding: 14px 0; margin: 0; border-bottom: 1px solid var(--line); }
 .people li:first-child { padding-top: 0; }
 .people b { display: block; font-weight: 600; font-size: 21px; }
-@media (max-width: 760px) { .bar { display: block; padding-top: 10px; } .tabs { gap: 0 22px; margin-right: calc(-1 * max(6vw, 18px)); } }
+@media (max-width: 760px) { .bar { display: block; padding-top: 10px; } .part[id] { scroll-margin-top: 120px; } .tabs { gap: 0 18px; margin-right: calc(-1 * max(6vw, 18px)); } }
 
 .proj .faces { list-style: none; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 32px 24px; }
 .faces li { margin: 0; line-height: 1.35; }
@@ -150,5 +150,5 @@ h3 { font-weight: 600; font-size: 26px; line-height: 1.2; margin-bottom: 8px; }
 .done { justify-content: flex-start; }
 .done .btn[href="../projects.html"] { margin-left: auto; }
 .btn[hidden] { display: none; }
-.paged .panel { min-height: 62vh; align-content: start; }
+.paged .panel { min-height: 30vh; align-content: start; }
 @media (max-width: 600px) { .done .btn[href="../projects.html"] { margin-left: 0; } .paged .done .btn { flex: 1 1 100%; } }
