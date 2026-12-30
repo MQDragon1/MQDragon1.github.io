@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CMOS ALU | Matthew Quan</title>
+<meta name="description" content="A 2-bit arithmetic logic unit, designed transistor by transistor in 45nm CMOS.">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/themes.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/style.css">
+<script src="../config.js"></script>
+<script src="../js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap"><nav aria-label="Main"><a href="../index.html">Matthew Quan</a><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav></header>
+<main id="main" class="p-projects wrap">
+<article class="proj"><a class="back" href="../projects.html">Back to projects</a>
+<h1>CMOS ALU</h1>
+<p class="say">A 2-bit arithmetic logic unit, designed transistor by transistor in 45nm CMOS.</p>
+<figure class="big"><svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Diagram of an ALU: two 2-bit inputs, a control input that picks the operation, and a 4-bit answer"><rect class="d-bg" width="800" height="600"/><path class="d-line" d="M150 210H290M150 390H290M510 300H640M400 110V195"/><path class="d-ink" d="M290 210l-20-11v22zM290 390l-20-11v22zM650 300l-20-11v22zM400 200l-11-20h22z"/><path class="d-fill" d="M290 140L510 230V370L290 460V335L330 300L290 265Z"/><text class="d-on" x="365" y="316">ALU</text><text class="d-l" x="70" y="220">A</text><text class="d-l" x="70" y="400">B</text><text class="d-t" x="400" y="90">Operation</text><text class="d-l" x="665" y="310">Answer</text></svg><figcaption>A simplified drawing of what goes in and what comes out.</figcaption></figure>
+<dl class="facts"><div><dt>When</dt><dd>Fall 2026</dd></div><div><dt>Class</dt><dd>CPE 151, CMOS and VLSI design</dd></div><div><dt>Team</dt><dd>Two people</dd></div><div><dt>Tools</dt><dd>Cadence Virtuoso, Pegasus, Linux</dd></div></dl>
+<section class="part"><h2>What it does</h2><div><p>It takes two 2-bit numbers and can add, subtract, multiply or compare them. Control signals pick the operation, and the answer comes out on four bits.</p></div></section><section class="part"><h2>How we built it</h2><div><p>We started from logic equations and drew the schematics. Then we laid out four basic gates: an inverter, NAND, NOR and XOR.</p><p>Everything else is made from those gates. We used them to build seven blocks, then placed and wired the blocks together into the full ALU.</p></div></section><section class="part"><h2>Starting over by hand</h2><div><p>At first I used scripts to generate the layouts. That turned out to be very inefficient. They used several types of metal where far fewer wires and connections would do.</p><p>So I redid it and laid out each component by hand.</p><p>Most of our time went into debugging and spacing out the wires.</p></div></section><section class="part"><h2>My part</h2><div><p>I did the schematics and layouts for the inverter, the XOR gate, the adder, the multiplier and the block that picks which answer goes out. My partner did the NAND, the NOR and the other four blocks. We put the full ALU together as a team.</p></div></section><section class="part"><h2>Checking it</h2><div><p>We ran two checks on every block before putting them together. DRC makes sure the layout follows the manufacturing rules. LVS makes sure the layout matches the schematic.</p><p>The full ALU passed both. DRC found 0 errors, and LVS came back as a match.</p></div></section><section class="part"><h2>What we learned</h2><div><p>We learned how to use Cadence Virtuoso, and how to go from logic equations to transistors and then to a full layout.</p><p>We also used Linux scripting, because we did the work by connecting remotely to the school&#39;s computers.</p><p>Working in small pieces made it much easier. We only had to draw each gate once, and checking every block on its own helped us find problems early. Sharing signals between blocks also meant we needed fewer gates.</p><p>Doing the layout by hand taught us a lot about spacing, and about small things like keeping cells the same height so the power rails line up.</p></div></section>
+</article>
+<div class="btns done" data-pager><a class="btn" href="../projects.html">Back to projects</a></div>
+</main>
+<footer class="end wrap"><ul><li><a href="mailto:matthewquan001@gmail.com">matthewquan001@gmail.com</a></li><li><a href="https://www.linkedin.com/in/mattquan123/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/MQDragon1" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></footer>
+</body>
+</html>

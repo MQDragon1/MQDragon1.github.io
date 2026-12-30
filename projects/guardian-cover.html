@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guardian Cover | Matthew Quan</title>
+<meta name="description" content="A steering wheel cover that warns a driver when both hands leave the wheel.">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/themes.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/style.css">
+<script src="../config.js"></script>
+<script src="../js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap"><nav aria-label="Main"><a href="../index.html">Matthew Quan</a><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav></header>
+<main id="main" class="p-projects wrap">
+<article class="proj">
+<h1>Guardian Cover</h1>
+<p class="say">A steering wheel cover that warns a driver when both hands leave the wheel.</p>
+<div class="bar"><a class="btn small-btn" href="../projects.html">Back to projects</a><nav class="tabs" aria-label="Guardian Cover pages"><a href="#about">About</a><a href="#how">How it works</a><a href="#story">Our story</a><a href="#contact">Contact</a></nav></div>
+
+
+<div class="panel" id="about"><figure class="big crop"><img src="../img/wiring.jpg" width="1200" height="1008" alt="Close-up of the ESP32 board, colored jumper wires and a pressure sensor strip on the wheel cover"><figcaption>The ESP32 board, the jumper wires and one of the pressure strips.</figcaption></figure><section class="part"><h2>About</h2><div><p>Newer cars can warn you when you stop paying attention. Most older ones can&#39;t. Guardian Cover is a steering wheel cover that adds that warning to the car you already have.</p><p>It started in November 2026 at Capital Hacks 5.0, where the five of us went from an idea to a working prototype in 48 hours. I&#39;m a co-founder and the hardware lead.</p><p>We won the Open Innovation Award and $500 there. On December 2 we took first place at the Roseville AI Startup Pitch Contest.</p><p class="links"><a href="https://www.startupfolsom.org/blog/guardian-cover-wins-roseville-ai-startup-pitch-contest" target="_blank" rel="noopener noreferrer">Read Startup Folsom&#39;s article</a><span data-landing-page></span></p></div></section></div><section class="part panel" id="how"><h2>How it works</h2><div><ol class="steps"><li>Thin-film pressure strips inside the cover feel your hands.</li><li>An ESP32-S3 board running C++ reads the strips.</li><li>If both hands are off the wheel, the board turns on a buzzer through a transistor.</li></ol><p>The team also built camera tracking that watches the driver&#39;s eyes and face, and a parent app that gets alerts.</p><h3 class="gap">A problem we ran into</h3><p>A relaxed hand barely presses on the strips. The cover can tell when your hands are on or off, but it can miss a very light touch. Covering more of the grip is what we want to fix next.</p><figure class="gap mid"><img src="../img/wheel.jpg" width="1200" height="1040" alt="The steering wheel cover held in one hand, with the board and wires taped to the right side" loading="lazy"><figcaption>The whole cover. The electronics sit on the right side.</figcaption></figure></div></section><section class="part stack panel" id="story"><h2>Our story</h2><div class="pairs"><div><h3>Deciding what to build</h3><p>First we worked out what Guardian Cover should be. We filled a whiteboard we called &#34;Business Side&#34; with the problem, our solution and what makes it different. The parts and laptops were already on the table.</p></div><div><h3>Building it together</h3><p>We went over the plan at the whiteboard, with the soldering station right next to us. We all worked around the same table. I worked on the hardware while others worked on the camera tracking and the parent app.</p></div></div></section><section class="part panel" id="contact"><h2>Contact</h2><div><p>Want to know more about Guardian Cover? Email the team, or visit our website.</p><p class="links"><a href="mailto:guardian.cover26@gmail.com">guardian.cover26@gmail.com</a></p><p class="links"><span data-landing-page></span><a href="https://www.linkedin.com/company/guardian-cover" target="_blank" rel="noopener noreferrer">Guardian Cover on LinkedIn</a></p></div></section>
+</article>
+<div class="btns done" data-pager><a class="btn" href="../projects.html">Back to projects</a></div>
+</main>
+<footer class="end wrap"><ul><li><a href="mailto:matthewquan001@gmail.com">matthewquan001@gmail.com</a></li><li><a href="https://www.linkedin.com/in/mattquan123/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/MQDragon1" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></footer>
+</body>
+</html>
